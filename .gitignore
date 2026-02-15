@@ -1,0 +1,8 @@
+
+# limerIQ orchestrator artifacts
+.orchestrator-logs/
+.orchestrator/
+.context/
+.worktrees/
+.worktree-history/
+logs/
